@@ -31,5 +31,11 @@
     "concurrently": "^7.6.0",
     "markdown-toc": "^1.2.0",
     "nodemon": "^2.0.21"
+  },
+  "nodemonConfig": {
+    "ignore": [
+      "testing/*",
+      "frontend/*"
+    ]
   }
 }

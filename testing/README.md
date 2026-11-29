@@ -9,6 +9,8 @@ testing/
 │   ├── test-data.js       #   seeded users/products, address, price oracle
 │   ├── db.js              #   MongoDB queries to verify DB updates
 │   ├── api.js             #   REST helpers for fast test setup
+│   ├── session.js         #   capture / replay / mutate session data (cookie, localStorage)
+│   ├── jwt.js             #   build forged / expired / tampered JWTs
 │   └── fixtures.js        #   `app` (page objects), `freshUser`, PayPal blocked
 ├── pages/                 # Page Object Model – one class per screen
 │   ├── Header.js, AuthPages.js, ShopPages.js

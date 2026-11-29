@@ -14,5 +14,9 @@ const appEnv = fs.existsSync(envFile) ? dotenv.parse(fs.readFileSync(envFile)) :
 
 export const FRONTEND_URL = process.env.FRONTEND_URL || 'http://localhost:3000';
 export const API_URL = process.env.API_URL || `http://localhost:${appEnv.PORT || 5000}`;
+// Used only by the session suite to build valid / expired / forged JWTs
+// (grey-box: the secret is known because we run the app locally).
+export const JWT_SECRET = process.env.JWT_SECRET || appEnv.JWT_SECRET || '';
+
 export const MONGO_URI =
   process.env.MONGO_URI || appEnv.MONGO_URI || 'mongodb://127.0.0.1:27017/proshop';
