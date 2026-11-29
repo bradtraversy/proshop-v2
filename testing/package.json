@@ -1,0 +1,29 @@
+{
+  "name": "proshop-testing",
+  "version": "1.0.0",
+  "description": "Playwright test suites (E2E, session-based, network) for ProShop v2",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:e2e": "playwright test tests/e2e",
+    "test:session": "playwright test tests/session",
+    "test:network": "playwright test tests/network",
+    "test:chromium": "playwright test --project=chromium",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report reports/html",
+    "codegen": "playwright codegen http://localhost:3000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "dotenv": "^18.0.10",
+    "mongodb": "^7.9.1"
+  }
+}
