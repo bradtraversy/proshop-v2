@@ -27,6 +27,7 @@
     "multer": "^1.4.5-lts.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.65.1",
     "@types/express": "^4.17.17",
     "concurrently": "^7.6.0",
     "markdown-toc": "^1.2.0",
