@@ -18,8 +18,13 @@ testing/
 └── tests/
     ├── e2e/               # end-to-end workflow tests
     ├── session/           # session-data based tests
-    └── network/           # network failure tests
+    ├── network/           # network failure tests (mocked/aborted/slow API)
+    ├── bypass/            # unauthorized access: UI route + API bypass
+    └── negative/          # form validation & API negative/edge cases
 ```
+
+Per-suite write-ups: `E2E_TESTING.md`, `SESSION_TESTING.md`,
+`NETWORK_BYPASS_NEGATIVE_TESTING.md` (network, bypass and negative suites).
 
 ## Prerequisites
 1. MongoDB running: `sudo systemctl start mongod`
@@ -36,6 +41,8 @@ use `SKIP_SEED=1` to skip that.
 | `npm run test:e2e` | E2E suite |
 | `npm run test:session` | Session-based suite |
 | `npm run test:network` | Network-failure suite |
+| `npm run test:bypass` | Unauthorized-access (bypass) suite |
+| `npm run test:negative` | Negative / form-validation suite |
 | `npm test` | Everything |
 | `npm run test:ui` | Interactive UI mode (pick & watch tests) |
 | `npm run test:headed` | Run with a visible browser |
